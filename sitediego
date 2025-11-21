@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Sapio | Psicólogo Clínico - TCC</title>
+    <meta name="description" content="Atendimento psicológico online baseado em evidências. Terapia Cognitivo-Comportamental para ansiedade e autocobrança.">
+    
+    <!-- Tailwind CSS (Estilização) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração das Cores Personalizadas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#1a1d24',  /* Fundo escuro/Texto */
+                            teal: '#00d8c0',  /* Cor de destaque/Botões */
+                            white: '#ffffff', /* Fundo claro */
+                            gray: '#f3f4f6'   /* Fundo secundário */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Fontes (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Ícones (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .scroll-smooth { scroll-behavior: smooth; }
+        
+        /* Efeito de hover no botão */
+        .btn-primary {
+            background-color: #00d8c0;
+            color: #1a1d24;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #00b8a3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 216, 192, 0.3);
+        }
+
+        /* Ajuste para imagem redonda */
+        .profile-img {
+            object-fit: cover;
+            border: 4px solid #00d8c0;
+        }
+    </style>
+</head>
+<body class="text-brand-dark bg-brand-white scroll-smooth">
+
+    <!-- HEADER / NAV -->
+    <header class="bg-brand-dark text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo Texto -->
+            <div class="flex items-center gap-2">
+                <div class="text-2xl font-bold text-brand-teal">Diego Sapio</div>
+                <span class="text-sm font-light opacity-80">| Psicólogo Clínico</span>
+            </div>
+            
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#sobre" class="hover:text-brand-teal transition">Sobre</a>
+                <a href="#beneficios" class="hover:text-brand-teal transition">Benefícios</a>
+                <a href="#como-funciona" class="hover:text-brand-teal transition">Como Funciona</a>
+                <a href="#faq" class="hover:text-brand-teal transition">Dúvidas</a>
+                <a href="https://wa.me/5511966073200?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20de%20avalia%C3%A7%C3%A3o." target="_blank" class="bg-brand-teal text-brand-dark px-5 py-2 rounded-full font-semibold hover:bg-white transition">
+                    Agendar Agora
+                </a>
+            </nav>
+
+            <!-- Botão Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden text-brand-teal text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Oculto por padrão) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-dark border-t border-gray-700">
+            <div class="flex flex-col p-6 space-y-4">
+                <a href="#sobre" class="hover:text-brand-teal">Sobre</a>
+                <a href="#beneficios" class="hover:text-brand-teal">Benefícios</a>
+                <a href="#como-funciona" class="hover:text-brand-teal">Como Funciona</a>
+                <a href="#faq" class="hover:text-brand-teal">Dúvidas Frequentes</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Dobra Principal) -->
+    <section class="relative bg-brand-white pt-12 pb-20 lg:pt-24 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-12">
+                
+                <!-- Texto -->
+                <div class="lg:w-1/2 text-center lg:text-left space-y-6">
+                    <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight text-brand-dark">
+                        Ansiedade, autocobrança e dificuldade de concentração atrapalhando sua vida?
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 font-medium">
+                        A Terapia Cognitivo-Comportamental pode te ajudar.
+                    </p>
+                    <div class="inline-block bg-gray-100 px-4 py-2 rounded-lg border-l-4 border-brand-teal mb-4">
+                        <p class="text-sm font-semibold text-brand-dark">
+                            <i class="fas fa-laptop-medical mr-2 text-brand-teal"></i>
+                            Atendimento online baseado em evidências científicas
+                        </p>
+                    </div>
+                    
+                    <div class="pt-4">
+                        <a href="https://wa.me/5511966073200?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20sess%C3%A3o%20de%20avalia%C3%A7%C3%A3o." target="_blank" class="btn-primary inline-flex items-center px-8 py-4 rounded-lg text-lg font-bold shadow-lg">
+                            <i class="fab fa-whatsapp mr-2 text-xl"></i>
+                            Agendar Sessão de Avaliação
+                        </a>
+                        <p class="text-xs text-gray-500 mt-2">*Atendimento particular e confidencial</p>
+                    </div>
+                </div>
+
+                <!-- Imagem -->
+                <div class="lg:w-1/2 flex flex-col items-center justify-center relative">
+                    <!-- Círculo decorativo de fundo -->
+                    <div class="absolute w-72 h-72 bg-brand-teal opacity-10 rounded-full -z-10 blur-2xl"></div>
+                    
+                    <!-- PLACEHOLDER DA FOTO (Substitua src pelo link da sua foto) -->
+                    <!-- Recomendo uma foto quadrada ou 4:5, profissional, sorrindo levemente -->
+                    <div class="relative">
+                        <img src="https://placehold.co/400x400/1a1d24/ffffff?text=Sua+Foto+Aqui" 
+                             alt="Foto do Psicólogo Diego Sapio" 
+                             class="w-64 h-64 md:w-80 md:h-80 rounded-full profile-img shadow-2xl object-cover mx-auto">
+                        
+                        <!-- Logo Flutuante -->
+                        <div class="absolute -bottom-4 -right-4 bg-white p-3 rounded-xl shadow-lg border border-gray-100 flex items-center gap-2">
+                            <i class="fas fa-brain text-brand-teal text-2xl"></i>
+                            <div class="text-xs font-bold leading-tight">
+                                Diego Sapio<br>
+                                <span class="text-brand-teal">Psicólogo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE / AUTORIDADE -->
+    <section id="sobre" class="bg-brand-dark text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Conheça o Profissional</h2>
+                <div class="w-20 h-1 bg-brand-teal mx-auto mb-6"></div>
+                <p class="text-gray-300 text-lg">
+                    Atuação baseada na ética, na ciência e no acolhimento humano.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left items-start max-w-5xl mx-auto">
+                <!-- Card 1 -->
+                <div class="bg-white/5 p-6 rounded-xl border border-white/10 hover:border-brand-teal transition duration-300">
+                    <i class="fas fa-id-card text-brand-teal text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Registro Profissional</h3>
+                    <p class="text-gray-400">Psicólogo inscrito no CRP sob o número <strong>06/187704</strong>.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white/5 p-6 rounded-xl border border-white/10 hover:border-brand-teal transition duration-300">
+                    <i class="fas fa-graduation-cap text-brand-teal text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Formação Acadêmica</h3>
+                    <p class="text-gray-400">Bacharel em Psicologia pelo <strong>Centro Universitário São Camilo</strong> (2023).</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white/5 p-6 rounded-xl border border-white/10 hover:border-brand-teal transition duration-300">
+                    <i class="fas fa-book-medical text-brand-teal text-3xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Especialista em TCC</h3>
+                    <p class="text-gray-400">Formação em Terapia Cognitivo-Comportamental pelo <strong>HC-USP</strong> (em conclusão 2025).</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center max-w-2xl mx-auto bg-brand-teal/10 p-6 rounded-lg border border-brand-teal/20">
+                <h4 class="text-brand-teal font-bold text-lg mb-2"><i class="fas fa-check-circle mr-2"></i>Por que TCC?</h4>
+                <p class="text-sm text-gray-300">
+                    A Terapia Cognitivo-Comportamental (TCC) é considerada a maior referência de tratamento psicológico para ansiedade e depressão de acordo com estudos científicos internacionais. Não utilizamos "achismos", utilizamos ciência aplicada ao bem-estar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section id="beneficios" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-dark">É Possível Aprender a Viver Melhor</h2>
+                <p class="text-gray-600 mt-2">O objetivo da terapia não é apenas falar, é transformar.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Item 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-brand-teal flex items-start gap-4">
+                    <span class="text-3xl">🧠</span>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Domínio dos Pensamentos</h3>
+                        <p class="text-gray-600">Você aprende a identificar e transformar ou lidar melhor com os pensamentos que causam sofrimento.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-brand-teal flex items-start gap-4">
+                    <span class="text-3xl">🎯</span>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Vida com Propósito</h3>
+                        <p class="text-gray-600">Construa uma vida que faça sentido para <strong>VOCÊ</strong> — não para as expectativas dos outros.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-brand-teal flex items-start gap-4">
+                    <span class="text-3xl">🚀</span>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Progresso Sustentável</h3>
+                        <p class="text-gray-600">Cresça no seu ritmo, com progresso real — não apenas sobrevivendo até a próxima data limite.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-brand-teal flex items-start gap-4">
+                    <span class="text-3xl">🍿</span>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Descanso Real</h3>
+                        <p class="text-gray-600">Assista sua série favorita sem pensar "deveria estar trabalhando" ou sinta prazer real em um café com amigos.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-10">
+                <a href="https://wa.me/5511966073200?text=Ol%C3%A1,%20gostaria%20de%20saber%20mais%20sobre%20a%20terapia." target="_blank" class="btn-primary px-8 py-3 rounded-full font-bold inline-flex items-center">
+                    <i class="fab fa-whatsapp mr-2"></i>
+                    Quero começar minha mudança
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-dark">Como Funciona o Atendimento</h2>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6 text-center max-w-6xl mx-auto">
+                <!-- Passo 1 -->
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-dark text-brand-teal rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="font-bold mb-2">Contato</h3>
+                    <p class="text-sm text-gray-600">Você clica no botão e me chama no WhatsApp para verificar horários.</p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-dark text-brand-teal rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="font-bold mb-2">Avaliação</h3>
+                    <p class="text-sm text-gray-600">1ª sessão dedicada a entender sua história e definir objetivos.</p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-dark text-brand-teal rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="font-bold mb-2">Sessões Online</h3>
+                    <p class="text-sm text-gray-600">Encontros semanais de 50 min via Google Meet, no conforto da sua casa.</p>
+                </div>
+
+                <!-- Passo 4 -->
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-dark text-brand-teal rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+                    <h3 class="font-bold mb-2">Evolução</h3>
+                    <p class="text-sm text-gray-600">Trabalhamos as técnicas para você ganhar autonomia emocional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (PERGUNTAS FREQUENTES) -->
+    <section id="faq" class="py-16 bg-brand-gray:50">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-10 text-brand-dark">Perguntas Frequentes</h2>
+            
+            <div class="space-y-4">
+                <!-- Pergunta 1 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-4 bg-white hover:bg-gray-50 text-left focus:outline-none" onclick="toggleFaq(1)">
+                        <span class="font-semibold text-brand-dark">Qual o valor da sessão?</span>
+                        <i id="icon-1" class="fas fa-chevron-down text-brand-teal"></i>
+                    </button>
+                    <div id="ans-1" class="hidden p-4 bg-gray-50 text-gray-600 text-sm border-t">
+                        Por questões éticas do Conselho Federal de Psicologia (CFP), valores são informados apenas por contato direto. Entre em contato pelo WhatsApp para saber mais sobre o investimento.
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-4 bg-white hover:bg-gray-50 text-left focus:outline-none" onclick="toggleFaq(2)">
+                        <span class="font-semibold text-brand-dark">Como funciona o sigilo?</span>
+                        <i id="icon-2" class="fas fa-chevron-down text-brand-teal"></i>
+                    </button>
+                    <div id="ans-2" class="hidden p-4 bg-gray-50 text-gray-600 text-sm border-t">
+                        O sigilo profissional é absoluto e garantido pelo Código de Ética. Tudo o que é falado em sessão é confidencial.
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-4 bg-white hover:bg-gray-50 text-left focus:outline-none" onclick="toggleFaq(3)">
+                        <span class="font-semibold text-brand-dark">Aceita convênios?</span>
+                        <i id="icon-3" class="fas fa-chevron-down text-brand-teal"></i>
+                    </button>
+                    <div id="ans-3" class="hidden p-4 bg-gray-50 text-gray-600 text-sm border-t">
+                        Os atendimentos são particulares. No entanto, muitos convênios oferecem a opção de reembolso mediante a apresentação de recibo, que eu emito para todas as sessões.
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="w-full flex justify-between items-center p-4 bg-white hover:bg-gray-50 text-left focus:outline-none" onclick="toggleFaq(4)">
+                        <span class="font-semibold text-brand-dark">Quanto tempo dura o tratamento?</span>
+                        <i id="icon-4" class="fas fa-chevron-down text-brand-teal"></i>
+                    </button>
+                    <div id="ans-4" class="hidden p-4 bg-gray-50 text-gray-600 text-sm border-t">
+                        Não é possível prometer um tempo exato, pois varia de acordo com cada pessoa e suas demandas. A Psicologia não trabalha com promessa de cura rápida, mas com construção de autonomia. Você tem total liberdade para encerrar o tratamento quando desejar.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GARANTIA / SEGURANÇA -->
+    <section class="bg-brand-dark text-white py-10 border-t border-gray-700">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <div>
+                    <i class="fas fa-lock text-brand-teal text-2xl mb-2"></i>
+                    <h4 class="font-bold">Sigilo Profissional</h4>
+                    <p class="text-xs text-gray-400">Código de Ética do Psicólogo</p>
+                </div>
+                <div>
+                    <i class="fas fa-video text-brand-teal text-2xl mb-2"></i>
+                    <h4 class="font-bold">Plataforma Segura</h4>
+                    <p class="text-xs text-gray-400">Atendimento via Google Meet</p>
+                </div>
+                <div>
+                    <i class="fas fa-door-open text-brand-teal text-2xl mb-2"></i>
+                    <h4 class="font-bold">Liberdade</h4>
+                    <p class="text-xs text-gray-400">Encerre quando quiser sem multa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-dark pt-10 pb-6 border-t border-gray-800 text-center">
+        <div class="container mx-auto px-6">
+            
+            <div class="mb-6 flex justify-center space-x-6">
+                <a href="https://instagram.com/diegosapio.psi" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-teal hover:text-brand-dark transition">
+                    <i class="fab fa-instagram text-xl"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/diego-sapio-pinto-ferraz/" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-teal hover:text-brand-dark transition">
+                    <i class="fab fa-linkedin-in text-xl"></i>
+                </a>
+                <a href="https://wa.me/5511966073200" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-teal hover:text-brand-dark transition">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                </a>
+            </div>
+
+            <p class="text-white font-bold text-lg">Diego Sapio Pinto Ferraz</p>
+            <p class="text-gray-500 text-sm mb-4">Psicólogo Clínico | CRP 06/187704</p>
+
+            <p class="text-gray-600 text-xs max-w-xl mx-auto leading-relaxed">
+                Aviso Legal: A psicoterapia é um processo de colaboração entre psicólogo e paciente. Os resultados variam de pessoa para pessoa e dependem do engajamento no processo. Este site não oferece tratamento médico de emergência. Em caso de crise suicida, ligue 188 (CVV).
+            </p>
+
+            <div class="mt-8 pt-8 border-t border-gray-800 text-xs text-gray-600">
+                &copy; 2024 Diego Sapio. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511966073200?text=Ol%C3%A1,%20estou%20no%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es." target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition z-50 animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Menu Mobile Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // FAQ Accordion
+        function toggleFaq(id) {
+            const ans = document.getElementById(`ans-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            
+            if (ans.classList.contains('hidden')) {
+                ans.classList.remove('hidden');
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            } else {
+                ans.classList.add('hidden');
+                icon.classList.add('fa-chevron-down');
+                icon.classList.remove('fa-chevron-up');
+            }
+        }
+    </script>
+</body>
+</html>
